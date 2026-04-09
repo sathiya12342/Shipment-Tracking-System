@@ -1,0 +1,10 @@
+2837:APP_OPEN:startTime=1775751010290
+4902:GENERAL_SHOW_PERSPECTIVE:perspective=org.eclipse.team.ui.TeamSynchronizingPerspective
+4903:GENERAL_VIEW_OPEN:view=org.jkiss.dbeaver.core.projectNavigator
+10753:CONNECTION_OPEN:origin=local&driver=mysql:mysql8
+32063:ENTITY_EDITOR_OPEN:className=MySQLTable&driver=mysql:mysql8
+419324:ENTITY_EDITOR_OPEN:className=MySQLTable&driver=mysql:mysql8
+437950:ENTITY_EDITOR_OPEN:className=MySQLTable&driver=mysql:mysql8
+3333176:Start task:type=mysqlDatabaseBackup
+3340983:Start task:type=mysqlDatabaseBackup
+3345771:Start task:type=mysqlDatabaseBackup
