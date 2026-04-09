@@ -1,0 +1,34 @@
+package com.example.shipsync.shipsyncpackage;
+
+import jakarta.persistence.*;
+import lombok.*;
+import java.time.LocalDateTime;
+
+@Entity
+@Table(name = "shipments")
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ShipmentBean {
+	@Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(unique = true, nullable = false)
+    private String trackingNumber;
+
+    private String senderName;
+    private String receiverName;
+    private String currentCity;
+    private String status; // Example: PENDING, IN_TRANSIT, DELIVERED
+
+    private LocalDateTime createdAt;
+    private LocalDateTime estimatedDelivery;
+
+    @PrePersist
+    protected void onCreate() {
+        this.createdAt = LocalDateTime.now();
+        this.status = "PENDING";
+    }
+
+}

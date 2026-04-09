@@ -1,0 +1,17 @@
+@Entity
+@Data @NoArgsConstructor @AllArgsConstructor
+public class Shipment {
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    @Column(unique = true)
+    private String trackingNumber;
+    private String senderName;
+    private String receiverName;
+    private String destinationCity;
+    private String currentStatus; // BOOKED, IN_TRANSIT, OUT_FOR_DELIVERY, DELIVERED
+    private LocalDateTime createdAt = LocalDateTime.now();
+
+    @OneToMany(cascade = CascadeType.ALL)
+    @JoinColumn(name = "shipment_id")
+    private List<TrackingHistory> history = new ArrayList<>();
+}

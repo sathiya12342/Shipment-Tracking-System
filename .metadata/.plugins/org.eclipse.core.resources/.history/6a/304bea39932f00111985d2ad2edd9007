@@ -1,0 +1,16 @@
+# App Name
+spring.application.name=shipsync
+
+# MySQL Database Connection
+spring.datasource.url=jdbc:mysql://localhost:3306/shipsync?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+spring.datasource.username=root
+spring.datasource.password=root
+
+# Hibernate / JPA Settings
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+# Mukkiyamaana line:
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+# Server Management
+server.port=8080

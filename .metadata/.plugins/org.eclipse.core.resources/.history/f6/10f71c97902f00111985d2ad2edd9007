@@ -1,0 +1,15 @@
+spring.application.name=shipsync
+
+# MySQL Connection
+spring.datasource.url=jdbc:mysql://localhost:3306/shipsync
+spring.datasource.username=root
+spring.datasource.password=root  # Unga MySQL password inga kudunga
+
+# JPA / Hibernate Settings
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+# Intha line-a correct-ah mathunga (Old MySQL8Dialect venaam)
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+server.port=8080

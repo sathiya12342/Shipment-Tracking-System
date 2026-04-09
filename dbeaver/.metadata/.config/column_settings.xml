@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<items>
+	<item id="DatabaseInstanceSelector">
+		<column name="Name" visible="true" order="0" width="241"/>
+		<column name="Description" visible="true" order="1" width="104"/>
+	</item>
+	<item id="NodeList/DataSourceDescriptor">
+		<column name="Name" visible="true" order="0" width="100"/>
+		<column name="Description" visible="true" order="1" width="104"/>
+		<column name="Origin" visible="true" order="2" width="100"/>
+		<column name="Driver Type" visible="true" order="3" width="104"/>
+	</item>
+	<item id="NodeList/PostgreProcedure">
+		<column name="Procedure Name" visible="true" order="0" width="437"/>
+		<column name="Language" visible="true" order="1" width="100"/>
+		<column name="Return Type" visible="true" order="2" width="109"/>
+		<column name="Aggregate" visible="true" order="3" width="100"/>
+		<column name="Window" visible="true" order="4" width="100"/>
+		<column name="Security Definer" visible="true" order="5" width="138"/>
+		<column name="Leakproof" visible="true" order="6" width="100"/>
+		<column name="Strict" visible="true" order="7" width="100"/>
+		<column name="Returns Set" visible="true" order="8" width="104"/>
+		<column name="Proc Volatile" visible="true" order="9" width="112"/>
+		<column name="Procedure Description" visible="true" order="10" width="189"/>
+	</item>
+	<item id="NodeList/PostgreSchema">
+		<column name="Name" visible="true" order="0" width="100"/>
+		<column name="Comment" visible="true" order="1" width="202"/>
+	</item>
+	<item id="SchemaSelector">
+		<column name="Name" visible="true" order="0" width="100"/>
+		<column name="Comment" visible="true" order="1" width="202"/>
+	</item>
+	<item id="Suggestion/NodeList/PostgreTableColumn">
+		<column name="Column Name" visible="true" order="0" width="195"/>
+		<column name="#" visible="true" order="1" width="40"/>
+		<column name="Data type" visible="true" order="2" width="126"/>
+		<column name="Identity" visible="true" order="3" width="74"/>
+		<column name="Collation" visible="false" order="4" width="100"/>
+		<column name="Not Null" visible="false" order="5" width="100"/>
+		<column name="Default" visible="false" order="6" width="380"/>
+		<column name="Comment" visible="true" order="4" width="93"/>
+	</item>
+	<item id="scriptSelectorViewer">
+		<column name="Script" visible="true" order="0" width="167"/>
+		<column name="Time" visible="true" order="1" width="228"/>
+		<column name="Info" visible="true" order="2" width="65"/>
+		<column name="Folder" visible="true" order="3" width="83"/>
+	</item>
+</items>

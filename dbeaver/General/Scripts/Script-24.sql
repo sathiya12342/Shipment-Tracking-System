@@ -1,0 +1,1 @@
+select * from password_log pl where user_id='SCL0001'

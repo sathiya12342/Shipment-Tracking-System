@@ -1,0 +1,1 @@
+SELECT * FROM legal_cases_register

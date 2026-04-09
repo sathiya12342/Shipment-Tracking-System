@@ -1,0 +1,10 @@
+1775246036307	Move 'Controller.java' to 'shipsync'
+1775246052867	Move 'ShipmentBean.java' to 'shipsync'
+1775246108929	Delete element
+1775246112189	Delete element
+1775247146929	Encapsulate field 'senderName'
+1775247153122	Encapsulate field 'receiverName'
+1775247157814	Encapsulate field 'currentCity'
+1775247162691	Encapsulate field 'status'
+1775247167244	Encapsulate field 'createdAt'
+1775247171604	Encapsulate field 'estimatedDelivery'

@@ -1,0 +1,133 @@
+2026-04-08 23:42:32.208 - DBeaver 24.3.5.202502162012 is starting
+2026-04-08 23:42:32.210 - OS: Windows 11 10.0 (amd64)
+2026-04-08 23:42:32.211 - Java version: 21.0.5 by Eclipse Adoptium (64bit)
+2026-04-08 23:42:32.211 - Install path: 'C:\Users\suman\AppData\Local\DBeaver'
+2026-04-08 23:42:32.213 - Instance path: 'file:/E:/sathiya/dbeaver/'
+2026-04-08 23:42:32.216 - Memory available 64Mb/1024Mb
+2026-04-08 23:42:32.216 - Platform not initialized: metadata folder may be not set
+2026-04-08 23:42:32.238 - Create display
+2026-04-08 23:42:32.433 - Initialize desktop platform...
+2026-04-08 23:42:32.672 - BounceCastle bundle found. Use JCE provider BC
+> Start Core File Systems [org.eclipse.core.filesystem 1.11.100.v20241022-0806]
+> Start Core Resource Management [org.eclipse.core.resources 3.22.0.v20241001-1711]
+> Start Team Support Core [org.eclipse.team.core 3.10.500.v20240621-0541]
+> Start DBeaver UI Navigator [org.jkiss.dbeaver.ui.navigator 1.0.149.202502162012]
+2026-04-08 23:42:33.080 - Initialize base platform...
+> Start DBeaver UI Editors - Base [org.jkiss.dbeaver.ui.editors.base 1.0.149.202502162012]
+2026-04-08 23:42:33.133 - send collected statistics
+2026-04-08 23:42:33.152 - Platform initialized (718ms)
+2026-04-08 23:42:33.240 - Starting instance server at http://localhost:8429
+2026-04-08 23:42:33.282 - Run workbench
+> Start Eclipse e4 Workbench SWT [org.eclipse.e4.ui.workbench.swt 0.17.600.v20241015-1729]
+> Start Eclipse Application Services [org.eclipse.e4.core.services 2.5.0.v20241015-2219]
+> Start Eclipse UI Application Services [org.eclipse.e4.ui.services 1.6.400.v20241015-1729]
+> Start Eclipse e4 Progress View [org.eclipse.e4.ui.progress 0.4.700.v20241015-1729]
+> Start Eclipse Bindings Support [org.eclipse.e4.ui.bindings 0.14.500.v20241015-1729]
+> Start Eclipse e4 core commands [org.eclipse.e4.core.commands 1.1.500.v20241015-1729]
+> Start EMF XML/XMI Persistence [org.eclipse.emf.ecore.xmi 2.38.0.v20240721-0634]
+> Start Eclipse CSS SWT Theme Support [org.eclipse.e4.ui.css.swt.theme 0.14.400.v20240424-0956]
+> Start Eclipse e4 Workbench Add-ons [org.eclipse.e4.ui.workbench.addons.swt 1.5.600.v20241107-2150]
+> Start Eclipse e4 Workbench SWT Renderer [org.eclipse.e4.ui.workbench.renderers.swt 0.16.600.v20241008-1401]
+> Start Eclipse Dependency Injection Extensions [org.eclipse.e4.core.di.extensions 0.18.300.v20240413-1529]
+> Start Eclipse CSS SWT Support [org.eclipse.e4.ui.css.swt 0.15.400.v20240321-1245]
+> Start Default Text Editor [org.eclipse.ui.editors 3.19.0.v20241106-0945]
+> Start Text Editor Framework [org.eclipse.ui.workbench.texteditor 3.19.0.v20241112-1917]
+2026-04-08 23:42:36.037 - Configure workbench window
+> Start DBeaver SQL Model [org.jkiss.dbeaver.model.sql 1.0.139.202502162012]
+2026-04-08 23:42:36.292 - Total database drivers: 122 (122)
+> Start Help System Core [org.eclipse.help 3.10.400.v20240415-0528]
+2026-04-08 23:42:36.520 - Create actions
+2026-04-08 23:42:36.537 - Disable Eclipse action set 'org.eclipse.ui.edit.text.actionSet.annotationNavigation'
+2026-04-08 23:42:36.538 - Disable Eclipse action set 'org.eclipse.ui.WorkingSetActionSet'
+2026-04-08 23:42:36.539 - Disable Eclipse action set 'org.eclipse.ui.actionSet.openFiles'
+2026-04-08 23:42:36.539 - Create workbench actions
+2026-04-08 23:42:37.309 - Initialize workbench window
+2026-04-08 23:42:37.320 - Finish initialization
+> Start DBeaver UI Editors - Data [org.jkiss.dbeaver.ui.editors.data 1.0.149.202502162012]
+> Start DBeaver UI Editors - SQL [org.jkiss.dbeaver.ui.editors.sql 1.0.149.202502162012]
+> Start DBeaver SQL Terminal [org.jkiss.dbeaver.ui.editors.sql.terminal 1.0.125.202502162012]
+> Start Core Compare Support [org.eclipse.compare.core 3.8.600.v20240915-0814]
+> Start Equinox Java Authentication and Authorization Service (JAAS) [org.eclipse.equinox.security 1.4.400.v20240702-1702]
+> Start Internet Connection Management UI [org.eclipse.ui.net 1.5.400.v20240413-1529]
+> Start Internet Connection Management [org.eclipse.core.net 1.5.500.v20240625-1706]
+> Start DBeaver Sample Database [org.jkiss.dbeaver.ui.config.sample 1.0.186.202502162012]
+> Start DBeaver Dashboard UI [org.jkiss.dbeaver.ui.dashboard 1.0.146.202502162012]
+> Start GEF Classic Draw2d [org.eclipse.draw2d 3.18.0.202411181923]
+> Start GEF Classic GEF (MVC) [org.eclipse.gef 3.20.0.202411181923]
+> Start DBeaver ERD UI [org.jkiss.dbeaver.erd.ui 3.0.109.202502162012]
+> Start DBeaver ERD Model [org.jkiss.dbeaver.erd.model 1.0.109.202502162012]
+> Start DBeaver JDBC Model [org.jkiss.dbeaver.model.jdbc 1.0.42.202502162012]
+> Start DBeaver PostgreSQL Model [org.jkiss.dbeaver.ext.postgresql 2.1.222.202502162012]
+> Start Console [org.eclipse.ui.console 3.14.200.v20240918-1457]
+> Start Debug Core [org.eclipse.debug.core 3.22.0.v20241113-1056]
+2026-04-08 23:42:41.860 - Connect with 'postgres' (postgres-jdbc-19cc315d6b9-7994dc2ec7ef823c)
+> Start DBeaver GIS Support [org.jkiss.dbeaver.data.gis 1.0.173.202502162012]
+> Start DBeaver SQL Language Semantic Model [org.jkiss.dbeaver.model.lsm 1.0.44.202502162012]
+> Start DBeaver Tasks - Native Tools UI [org.jkiss.dbeaver.tasks.native.ui 1.0.127.202502162012]
+> Start DBeaver PostgreSQL UI [org.jkiss.dbeaver.ext.postgresql.ui 1.0.125.202502162012]
+> Start DBeaver Tasks - General UI [org.jkiss.dbeaver.tasks.ui 1.0.127.202502162012]
+2026-04-08 23:42:43.199 - java.net.MalformedURLException: no protocol: tips.xml
+java.net.MalformedURLException: no protocol: tips.xml
+	at java.base/java.net.URL.<init>(Unknown Source)
+	at java.base/java.net.URL.<init>(Unknown Source)
+	at java.base/java.net.URL.<init>(Unknown Source)
+	at org.jkiss.dbeaver.ui.app.standalone.tipoftheday.ShowTipOfTheDayHandler.loadTips(ShowTipOfTheDayHandler.java:83)
+	at org.jkiss.dbeaver.ui.app.standalone.tipoftheday.ShowTipOfTheDayHandler.showTipOfTheDay(ShowTipOfTheDayHandler.java:50)
+	at org.jkiss.dbeaver.ui.app.standalone.tipoftheday.TipOfTheDayInitializer$1.runInUIThread(TipOfTheDayInitializer.java:40)
+	at org.eclipse.ui.progress.UIJob.lambda$0(UIJob.java:148)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4177)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3793)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:663)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:570)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.jkiss.dbeaver.ui.app.standalone.DBeaverApplication.start(DBeaverApplication.java:293)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:143)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:109)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:439)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:271)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.jkiss.dbeaver.launcher.DBeaverLauncher.invokeFramework(DBeaverLauncher.java:665)
+	at org.jkiss.dbeaver.launcher.DBeaverLauncher.basicRun(DBeaverLauncher.java:621)
+	at org.jkiss.dbeaver.launcher.DBeaverLauncher.run(DBeaverLauncher.java:1476)
+2026-04-08 23:42:48.709 - Connect with 'shipsync' (mysql8-19d54ab0c3c-659d0ab436e3ed44)
+> Start DBeaver MySQL Support [org.jkiss.dbeaver.ext.mysql 2.1.234.202502162012]
+2026-04-08 23:42:48.734 - Execution context opened (shipsync; Main; 0)
+2026-04-08 23:42:49.092 - Execution context opened (shipsync; Metadata; 1)
+2026-04-08 23:42:49.262 - Connected (mysql8-19d54ab0c3c-659d0ab436e3ed44, MySQL Connector/J [mysql-connector-j-8.2.0 (Revision: 06a1f724497fd81c6a659131fda822c9e5085b6c)])
+2026-04-08 23:43:03.444 - Connection attempt timed out.
+org.jkiss.dbeaver.model.exec.DBCConnectException: Connection attempt timed out.
+	at org.jkiss.dbeaver.model.impl.jdbc.JDBCDataSource.openConnection(JDBCDataSource.java:258)
+	at org.jkiss.dbeaver.ext.postgresql.model.PostgreDataSource.openConnection(PostgreDataSource.java:558)
+	at org.jkiss.dbeaver.ext.postgresql.model.PostgreDataSource.loadAvailableDatabases(PostgreDataSource.java:186)
+	at org.jkiss.dbeaver.ext.postgresql.model.PostgreDataSource.initializeRemoteInstance(PostgreDataSource.java:169)
+	at org.jkiss.dbeaver.model.impl.jdbc.JDBCDataSource.<init>(JDBCDataSource.java:109)
+	at org.jkiss.dbeaver.model.impl.jdbc.JDBCDataSource.<init>(JDBCDataSource.java:100)
+	at org.jkiss.dbeaver.ext.postgresql.model.PostgreDataSource.<init>(PostgreDataSource.java:106)
+	at org.jkiss.dbeaver.ext.postgresql.PostgreDataSourceProvider.openDataSource(PostgreDataSourceProvider.java:115)
+	at org.jkiss.dbeaver.registry.DataSourceDescriptor.openDataSource(DataSourceDescriptor.java:1417)
+	at org.jkiss.dbeaver.registry.DataSourceDescriptor.connect0(DataSourceDescriptor.java:1280)
+	at org.jkiss.dbeaver.registry.DataSourceDescriptor.connect(DataSourceDescriptor.java:1070)
+	at org.jkiss.dbeaver.runtime.jobs.ConnectJob.run(ConnectJob.java:78)
+	at org.jkiss.dbeaver.model.runtime.AbstractJob.run(AbstractJob.java:119)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.postgresql.util.PSQLException: Connection attempt timed out.
+	at org.postgresql.Driver$ConnectThread.getResult(Driver.java:410)
+	at org.postgresql.Driver.connect(Driver.java:305)
+	at org.jkiss.dbeaver.model.impl.jdbc.JDBCConnectionOpener.run(JDBCConnectionOpener.java:109)
+	at org.jkiss.dbeaver.model.impl.jdbc.JDBCConnectionOpener.run(JDBCConnectionOpener.java:83)
+	at org.jkiss.dbeaver.model.impl.jdbc.JDBCDataSource.openConnection(JDBCDataSource.java:214)
+	... 13 more
+2026-04-08 23:44:22.975 - Dispose navigator model
+2026-04-08 23:44:23.130 - DBeaver is stopping
+2026-04-08 23:44:23.132 - Stop instance server
+2026-04-08 23:44:24.139 - Instance server has been stopped
+2026-04-08 23:44:24.139 - DBeaver shutdown completed

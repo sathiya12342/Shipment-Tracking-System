@@ -1,0 +1,34 @@
+package com.example.shipsync.service;
+
+import com.example.shipsync.model.ShipmentBean;
+import com.example.shipsync.repository.ShipmentRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import java.time.LocalDateTime;
+import java.util.List;
+import java.util.UUID;
+
+@Service
+public class ShipmentService {
+    @Autowired private ShipmentRepository shipmentRepository;
+
+    // 1. New Booking Logic
+    public Shipment bookShipment(Shipment shipment) {
+        shipment.setTrackingNumber("SYNC-" + UUID.randomUUID().toString().substring(0, 8).toUpperCase());
+        shipment.setCurrentStatus("BOOKED");
+        return shipmentRepository.save(shipment);
+    }
+
+    // 2. Update Status with History Tracking Logic
+    public Shipment updateStatus(Long id, String newStatus, String location) {
+        Shipment shipment = shipmentRepository.findById(id).orElseThrow();
+        shipment.setCurrentStatus(newStatus);
+        
+        TrackingHistory history = new TrackingHistory();
+        history.setLocation(location);
+        history.setStatusUpdate(newStatus);
+        shipment.getHistory().add(history);
+        
+        return shipmentRepository.save(shipment);
+    }
+}
